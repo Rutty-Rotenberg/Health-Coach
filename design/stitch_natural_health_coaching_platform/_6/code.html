@@ -1,0 +1,225 @@
+<!DOCTYPE html><html lang="he" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>התחברות למתאמנות — פשוט לחיות טבעי</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#2E7D4F',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#D3F0DC',
+        'on-primary-container': '#144729',
+        'secondary': '#6B5C4C',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#F1DCC8',
+        'on-secondary-container': '#3B2E21',
+        'tertiary': '#23633D',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#D9F3DF',
+        'on-tertiary-container': '#144729',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#690005',
+        'success': '#2E7D4F',
+        'on-success': '#FFFFFF',
+        'success-container': '#D7F3E0',
+        'on-success-container': '#144729',
+        'warning': '#8C5E22',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FAECD8',
+        'on-warning-container': '#4A3110',
+        'info': '#356B70',
+        'on-info': '#FFFFFF',
+        'info-container': '#E0F0F1',
+        'on-info-container': '#183B3E',
+        'background': '#FFFFFF',
+        'on-background': '#1C1C18',
+        'surface': '#FFFFFF',
+        'surface-dim': '#E3E8E4',
+        'surface-bright': '#FFFFFF',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F7FAF8',
+        'surface-container': '#EFF5F1',
+        'surface-container-high': '#E6EFE9',
+        'surface-container-highest': '#DCE8E0',
+        'on-surface': '#1C1C18',
+        'surface-variant': '#E1EBE4',
+        'on-surface-variant': '#434842',
+        'outline': '#737872',
+        'outline-variant': '#C3CEC6',
+        'inverse-surface': '#31312D',
+        'inverse-on-surface': '#F3F0EA',
+        'inverse-primary': '#8AD4A6',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Frank Ruhl Libre"', 'sans-serif'],
+        'headline': ['"Frank Ruhl Libre"', 'sans-serif'],
+        'title': ['"Heebo"', 'sans-serif'],
+        'body': ['"Heebo"', 'sans-serif'],
+        'label': ['"Heebo"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;600;700&amp;family=Heebo:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary-container selection:text-on-primary-container">
+  <div class="min-h-[1024px] flex flex-col justify-between" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Minimal Auth Header -->
+    <header class="px-gutter-md md:px-gutter-xl py-gutter-md flex items-center justify-between max-w-7xl w-full mx-auto">
+      <a href="../public-home/PublicHome.html" class="flex items-center gap-gutter-sm">
+        <div class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center text-on-primary-container shrink-0">
+          <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">spa</span>
+        </div>
+        <span data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">פשוט לחיות טבעי</span>
+      </a>
+
+      <a href="../public-home/PublicHome.html" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+        <span>חזרה לאתר</span>
+      </a>
+    </header>
+
+    <!-- Centered Auth Card -->
+    <main class="flex-1 flex items-center justify-center px-gutter-md py-gutter-xl">
+      <section class="relative overflow-hidden w-full max-w-md bg-surface-container-lowest rounded-xl p-gutter-lg md:p-gutter-xl border border-primary/20 shadow-[0_4px_20px_-4px_rgba(28,28,24,0.06)] flex flex-col gap-gutter-lg">
+        <svg class="hidden sm:block absolute -left-3 -top-3 w-32 h-32 text-primary/20 pointer-events-none" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+          <path d="M14 12C34 36 58 56 94 72" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"></path>
+          <path d="M46 40C48 20 62 10 82 10C80 30 66 40 46 40Z" fill="currentColor" fill-opacity="0.45"></path>
+          <path d="M66 58C46 62 34 76 36 96C56 94 68 78 66 58Z" fill="currentColor" fill-opacity="0.35"></path>
+        </svg>
+        <svg class="hidden sm:block absolute -right-4 -bottom-4 w-28 h-28 text-primary/15 pointer-events-none" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+          <path d="M104 108C86 80 62 56 26 36" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"></path>
+          <path d="M72 74C90 68 98 52 94 36C76 38 66 54 72 74Z" fill="currentColor" fill-opacity="0.45"></path>
+          <path d="M50 54C46 36 32 22 12 22C14 42 30 54 50 54Z" fill="currentColor" fill-opacity="0.5"></path>
+        </svg>
+
+        <div class="relative z-10 flex flex-col gap-gutter-xs">
+          <span data-component-id="badge-botanical" data-component-type="badge" data-component-variant="status" class="self-start inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-primary-container/50 text-on-primary-container border border-primary-container mb-gutter-xs">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">lock</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">אזור אישי מאובטח</span>
+          </span>
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">כניסה למתאמנות</h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+            התחברי כדי לצפות בתוכנית האישית שלך, במשימות השבועיות ובספריית התוכן הפרטית.
+          </p>
+        </div>
+
+        <form class="relative z-10 flex flex-col gap-gutter-md" action="../client-dashboard/ClientDashboard.html">
+          <label class="flex flex-col gap-gutter-xs w-full">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">דוא״ל</span>
+            <input type="email" required value="noa.levi@natural.co.il" placeholder="name@example.co.il" class="w-full px-gutter-md py-gutter-sm min-h-[44px] rounded-md bg-surface-container-lowest border border-outline-variant text-on-surface placeholder:text-outline font-body text-body-md focus:border-primary focus:ring-1 focus:ring-primary transition-colors duration-state-change">
+          </label>
+
+          <label class="flex flex-col gap-gutter-xs w-full">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">סיסמה</span>
+              <a href="../public-contact/PublicContact.html" class="font-label text-label-sm text-primary hover:underline">שכחת סיסמה?</a>
+            </div>
+            <div class="relative flex items-center">
+              <input id="password-input" type="password" required value="••••••••" class="w-full pl-11 pr-gutter-md py-gutter-sm min-h-[44px] rounded-md bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-body-md focus:border-primary focus:ring-1 focus:ring-primary transition-colors duration-state-change">
+              <button type="button" id="toggle-password" aria-label="הצגת סיסמה" class="absolute left-2 w-9 h-9 rounded-full flex items-center justify-center text-outline hover:text-on-surface">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">visibility</span>
+              </button>
+            </div>
+          </label>
+
+          <label class="inline-flex items-center gap-gutter-sm cursor-pointer">
+            <input type="checkbox" checked class="rounded border-outline-variant text-primary focus:ring-primary">
+            <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">זכור אותי במכשיר זה</span>
+          </label>
+
+          <button type="submit" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-sm min-h-[48px] rounded-full !bg-primary text-on-primary hover:!bg-tertiary font-label text-label-lg transition-colors duration-state-change">
+            <span>כניסה לאזור האישי</span>
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_back</span>
+          </button>
+        </form>
+
+        <div class="relative z-10 pt-gutter-md border-t border-outline-variant/50 text-center">
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+            עדיין לא מתאמנת אצלנו?
+            <a href="../public-contact/PublicContact.html" class="font-label text-label-lg text-primary hover:underline">לתיאום שיחת היכרות</a>
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="py-gutter-md text-center">
+      <p data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">פשוט לחיות טבעי · גישה פרטית למתאמנות רשומות בלבד</p>
+    </footer>
+  </div>
+
+  <script>
+    const toggleBtn = document.getElementById('toggle-password');
+    const pwdInput = document.getElementById('password-input');
+    if (toggleBtn && pwdInput) {
+      toggleBtn.addEventListener('click', () => {
+        const isPwd = pwdInput.type === 'password';
+        pwdInput.type = isPwd ? 'text' : 'password';
+      });
+    }
+  </script>
+
+
+</body></html>

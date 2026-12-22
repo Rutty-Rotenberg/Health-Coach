@@ -1,0 +1,46 @@
+@import 'tailwindcss';
+
+/*
+ * Design tokens from the Stitch design system (design/.../design_system.md).
+ * Each token creates Tailwind classes, e.g. --color-primary -> bg-primary.
+ */
+@theme {
+  --color-primary: #2e7d4f;
+  --color-primary-dark: #23633d;
+  --color-mint: #d3f0dc;
+  --color-on-mint: #144729;
+  --color-beige: #f1dcc8;
+  --color-on-beige: #3b2e21;
+  --color-surface: #ffffff;
+  --color-surface-low: #f7faf8;
+  --color-ink: #1c1c18;
+  --color-muted: #434842;
+  --color-line: #c3cec6;
+  --color-danger: #ba1a1a;
+
+  --font-sans: 'Heebo Variable', 'Heebo', system-ui, sans-serif;
+  --font-heading: 'Frank Ruhl Libre', Georgia, serif;
+
+  --radius-card: 1.5rem;
+  --shadow-card: 0 4px 20px -4px rgb(28 28 24 / 0.05);
+}
+
+@layer base {
+  body {
+    @apply bg-surface font-sans text-ink antialiased;
+  }
+
+  h1,
+  h2,
+  h3 {
+    @apply font-heading font-bold text-balance;
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-primary;
+  }
+
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+}

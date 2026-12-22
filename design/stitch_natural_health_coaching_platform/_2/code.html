@@ -1,0 +1,318 @@
+<!DOCTYPE html><html lang="he" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>דף הבית — פשוט לחיות טבעי</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#2E7D4F',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#D3F0DC',
+        'on-primary-container': '#144729',
+        'secondary': '#6B5C4C',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#F1DCC8',
+        'on-secondary-container': '#3B2E21',
+        'tertiary': '#23633D',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#D9F3DF',
+        'on-tertiary-container': '#144729',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#690005',
+        'success': '#2E7D4F',
+        'on-success': '#FFFFFF',
+        'success-container': '#D7F3E0',
+        'on-success-container': '#144729',
+        'warning': '#8C5E22',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FAECD8',
+        'on-warning-container': '#4A3110',
+        'info': '#356B70',
+        'on-info': '#FFFFFF',
+        'info-container': '#E0F0F1',
+        'on-info-container': '#183B3E',
+        'background': '#FFFFFF',
+        'on-background': '#1C1C18',
+        'surface': '#FFFFFF',
+        'surface-dim': '#E3E8E4',
+        'surface-bright': '#FFFFFF',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F7FAF8',
+        'surface-container': '#EFF5F1',
+        'surface-container-high': '#E6EFE9',
+        'surface-container-highest': '#DCE8E0',
+        'on-surface': '#1C1C18',
+        'surface-variant': '#E1EBE4',
+        'on-surface-variant': '#434842',
+        'outline': '#737872',
+        'outline-variant': '#C3CEC6',
+        'inverse-surface': '#31312D',
+        'inverse-on-surface': '#F3F0EA',
+        'inverse-primary': '#8AD4A6',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Frank Ruhl Libre"', 'sans-serif'],
+        'headline': ['"Frank Ruhl Libre"', 'sans-serif'],
+        'title': ['"Heebo"', 'sans-serif'],
+        'body': ['"Heebo"', 'sans-serif'],
+        'label': ['"Heebo"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;600;700&amp;family=Heebo:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary-container selection:text-on-primary-container">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Public Site Header -->
+    <header class="sticky top-0 z-30 bg-surface border-b border-outline-variant/50">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-xl py-gutter-md flex items-center justify-between gap-gutter-md">
+        <a href="PublicHome.html" class="flex items-center gap-gutter-sm shrink-0">
+          <div class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center text-on-primary-container shrink-0">
+            <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">spa</span>
+          </div>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">פשוט לחיות טבעי</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant hidden sm:block">ליווי אישי לבריאות ולאורח חיים</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav aria-label="ניווט ראשי" class="hidden md:flex items-center gap-gutter-sm">
+          <a href="PublicHome.html" class="px-gutter-md py-gutter-xs rounded-full bg-primary-container text-on-primary-container font-label text-label-lg transition-colors duration-state-change">דף הבית</a>
+          <a href="../public-about/PublicAbout.html" class="px-gutter-md py-gutter-xs rounded-full text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">אודות</a>
+          <a href="../public-services/PublicServices.html" class="px-gutter-md py-gutter-xs rounded-full text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">שירותים ותוכניות</a>
+          <a href="../public-contact/PublicContact.html" class="px-gutter-md py-gutter-xs rounded-full text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">צור קשר</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <a href="../public-login/PublicLogin.html" data-component-id="button-primary-pill" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md md:px-gutter-lg py-gutter-sm min-h-[44px] rounded-full bg-primary text-on-primary hover:bg-tertiary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">lock</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">כניסת מתאמנות</span>
+          </a>
+          <button type="button" id="mobile-menu-btn" aria-label="פתיחת תפריט" class="md:hidden inline-flex items-center justify-center w-11 h-11 rounded-full bg-surface-container-low text-on-surface border border-outline-variant/60">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <nav id="mobile-menu" aria-label="ניווט מובייל" class="hidden md:hidden border-t border-outline-variant/40 bg-surface-container-low px-gutter-md py-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <a href="PublicHome.html" class="px-gutter-md py-gutter-sm rounded-lg bg-primary-container text-on-primary-container font-label text-label-lg">דף הבית</a>
+          <a href="../public-about/PublicAbout.html" class="px-gutter-md py-gutter-sm rounded-lg text-on-surface-variant hover:bg-surface-container font-label text-label-lg">אודות</a>
+          <a href="../public-services/PublicServices.html" class="px-gutter-md py-gutter-sm rounded-lg text-on-surface-variant hover:bg-surface-container font-label text-label-lg">שירותים ותוכניות</a>
+          <a href="../public-contact/PublicContact.html" class="px-gutter-md py-gutter-sm rounded-lg text-on-surface-variant hover:bg-surface-container font-label text-label-lg">צור קשר</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="flex-1">
+      <!-- Hero Section -->
+      <section class="max-w-7xl mx-auto px-gutter-md md:px-gutter-xl py-gutter-xl md:py-section">
+        <div class="relative overflow-hidden rounded-xl bg-gradient-to-l from-primary-container/45 via-primary-container/25 to-surface-container-lowest border border-primary/25 p-gutter-lg md:p-section grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <svg class="hidden lg:block absolute left-2 -bottom-6 w-60 h-60 text-primary/25 pointer-events-none" viewBox="0 0 220 220" fill="none" aria-hidden="true">
+            <path d="M22 204C58 150 104 106 188 60" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"></path>
+            <path d="M84 136C54 124 40 100 48 70C78 76 94 100 84 136Z" fill="currentColor" fill-opacity="0.45" stroke="currentColor" stroke-width="2"></path>
+            <path d="M124 100C98 84 88 58 100 30C128 38 140 66 124 100Z" fill="currentColor" fill-opacity="0.38" stroke="currentColor" stroke-width="2"></path>
+            <path d="M162 74C166 44 186 26 212 24C210 52 190 72 162 74Z" fill="currentColor" fill-opacity="0.55" stroke="currentColor" stroke-width="2"></path>
+            <path d="M106 116C136 116 162 132 166 162C136 162 114 144 106 116Z" fill="currentColor" fill-opacity="0.32" stroke="currentColor" stroke-width="2"></path>
+          </svg>
+          <svg class="hidden lg:block absolute -right-4 -top-4 w-36 h-36 text-primary/20 pointer-events-none" viewBox="0 0 160 160" fill="none" aria-hidden="true">
+            <path d="M144 14C112 42 84 70 50 106" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"></path>
+            <path d="M108 46C108 24 124 10 146 10C144 34 128 48 108 46Z" fill="currentColor" fill-opacity="0.45" stroke="currentColor" stroke-width="1.8"></path>
+            <path d="M84 70C62 64 50 46 54 24C76 26 88 46 84 70Z" fill="currentColor" fill-opacity="0.35" stroke="currentColor" stroke-width="1.8"></path>
+          </svg>
+
+          <div class="lg:col-span-7 flex flex-col gap-gutter-lg relative z-10">
+            <span data-component-id="badge-botanical-light" data-component-type="badge" data-component-variant="status" class="self-start inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-surface-container-lowest text-primary border border-primary-container">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">eco</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md">ליווי אישי לבריאות טבעית</span>
+            </span>
+
+            <h1 data-design-text-token="display-lg" class="font-headline text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
+              לחיות באיזון טבעי, בקצב שלך
+            </h1>
+
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty">
+              תהליך ליווי אישי, חם ומדויק לבניית הרגלים בריאים שמחזיקים לאורך זמן — בלי דיאטות קיצוניות, בלי לחץ ובגישה הוליסטית שמתאימה לחיים האמיתיים שלך.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+              <a href="../public-contact/PublicContact.html" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-sm min-h-[48px] rounded-full bg-primary text-on-primary hover:bg-tertiary transition-colors duration-state-change">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">לתיאום שיחת היכרות</span>
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_back</span>
+              </a>
+              <a href="../public-services/PublicServices.html" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-sm min-h-[48px] rounded-full bg-surface-container-lowest text-primary border border-primary-container hover:bg-primary-container/50 transition-colors duration-state-change">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">מסלולי הליווי</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 relative z-10">
+            <div class="rounded-xl overflow-hidden border border-outline-variant/50 shadow-[0_4px_20px_-4px_rgba(28,28,24,0.08)] bg-surface-container-lowest">
+              <img src="images/image_1.png" alt="שולחן בוקר טבעי עם חליטת צמחים ועלי מרווה באור רך" class="w-full h-72 md:h-96 object-cover">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Coaching Philosophy Section -->
+      <section class="max-w-7xl mx-auto px-gutter-md md:px-gutter-xl pb-section flex flex-col gap-gutter-xl">
+        <div class="max-w-2xl flex flex-col gap-gutter-sm">
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance">הגישה של פשוט לחיות טבעי</h2>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant text-pretty">
+            בריאות אמיתית נבנית בצעדים קטנים, מתוך הקשבה לגוף ושילוב הרמוני של תזונה טבעית, תנועה ושינה בשגרה היומיומית.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <article class="h-full bg-surface-container-lowest rounded-xl p-gutter-lg border border-outline-variant/60 shadow-[0_4px_20px_-4px_rgba(28,28,24,0.05)] flex flex-col gap-gutter-md">
+            <div class="w-12 h-12 rounded-full bg-primary-container flex items-center justify-center text-on-primary-container">
+              <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">favorite</span>
+            </div>
+            <h3 data-design-text-token="headline-sm" class="font-title text-headline-sm text-on-surface">תוכנית מותאמת אישית</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+              כל תהליך מתחיל בפגישת היכרות פרונטלית מעמיקה, שבה אנו בונות יחד תוכנית ריאלית המותאמת לסדר היום, להעדפות ולמטרות שלך.
+            </p>
+          </article>
+
+          <article class="h-full bg-secondary-container/35 rounded-xl p-gutter-lg border border-secondary-container flex flex-col gap-gutter-md">
+            <div class="w-12 h-12 rounded-full bg-secondary-container flex items-center justify-center text-on-secondary-container">
+              <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">psychiatry</span>
+            </div>
+            <h3 data-design-text-token="headline-sm" class="font-title text-headline-sm text-on-surface">הרגלים שנשארים לכל החיים</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+              ללא תפריטים נוקשים וללא איסורים מיותרים — מתמקדים בשינויים מדורגים וטבעיים שהופכים לחלק נינוח מהשגרה שלך.
+            </p>
+          </article>
+
+          <article class="h-full bg-surface-container-lowest rounded-xl p-gutter-lg border border-outline-variant/60 shadow-[0_4px_20px_-4px_rgba(28,28,24,0.05)] flex flex-col gap-gutter-md">
+            <div class="w-12 h-12 rounded-full bg-tertiary-container flex items-center justify-center text-on-tertiary-container">
+              <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">verified_user</span>
+            </div>
+            <h3 data-design-text-token="headline-sm" class="font-title text-headline-sm text-on-surface">ליווי צמוד ואזור אישי</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+              בין הפגישות מחכה לך אזור אישי מאובטח למעקב אחר היעדים, סיכומי הפגישות ותכנים מותאמים שפתוחים למתאמנות בתהליך בלבד.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Coach Intro + CTA Banner -->
+      <section class="max-w-7xl mx-auto px-gutter-md md:px-gutter-xl pb-section">
+        <div class="bg-surface-container-low rounded-xl p-gutter-lg md:p-gutter-xl border border-outline-variant/60 flex flex-col md:flex-row items-center justify-between gap-gutter-xl">
+          <div class="flex flex-col sm:flex-row items-center sm:items-start gap-gutter-lg text-center sm:text-right">
+            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAIAAAACCAIAAAD91JpzAAAAFklEQVR4nGP8//8/AwMDEwMDAwMDAwAkBgMB/DXemwAAAABJRU5ErkJggg==" alt="מיכל שפירא" class="w-24 h-24 rounded-full object-cover ring-4 ring-primary-container shrink-0">
+            <div class="flex flex-col gap-gutter-xs max-w-xl">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-primary">נעים להכיר</span>
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">מיכל שפירא — מאמנת לבריאות טבעית</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                מלווה נשים וגברים ליצירת אורח חיים בריא, רגוע ומאוזן מתוך חיבור לטבע ולצרכים האישיים של הגוף.
+              </p>
+            </div>
+          </div>
+          <div class="flex flex-wrap items-center gap-gutter-sm shrink-0">
+            <a href="../public-about/PublicAbout.html" class="inline-flex items-center justify-center px-gutter-lg py-gutter-sm min-h-[44px] rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant hover:bg-surface-container-high font-label text-label-lg transition-colors duration-state-change">עוד על הגישה שלי</a>
+            <a href="../public-contact/PublicContact.html" class="inline-flex items-center justify-center px-gutter-lg py-gutter-sm min-h-[44px] rounded-full bg-primary text-on-primary hover:bg-tertiary font-label text-label-lg transition-colors duration-state-change">דברי איתי</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Public Site Footer -->
+    <footer class="bg-surface-container-low border-t border-outline-variant/60">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-xl py-gutter-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-primary text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">spa</span>
+            <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">פשוט לחיות טבעי · מיכל שפירא</span>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant tabular-nums">054-7128890 · michal@natural-living.co.il · תל אביב והסביבה</p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-gutter-md">
+          <a href="PublicHome.html" class="font-label text-label-md text-on-surface-variant hover:text-primary">דף הבית</a>
+          <a href="../public-about/PublicAbout.html" class="font-label text-label-md text-on-surface-variant hover:text-primary">אודות</a>
+          <a href="../public-services/PublicServices.html" class="font-label text-label-md text-on-surface-variant hover:text-primary">שירותים ותוכניות</a>
+          <a href="../public-contact/PublicContact.html" class="font-label text-label-md text-on-surface-variant hover:text-primary">צור קשר</a>
+          <a href="../public-login/PublicLogin.html" class="font-label text-label-md text-primary hover:underline">התחברות למתאמנות</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    if (menuBtn && mobileMenu) {
+      menuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+      });
+    }
+  </script>
+
+
+</body></html>

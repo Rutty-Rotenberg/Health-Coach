@@ -1,0 +1,16 @@
+node_modules
+dist
+.vite
+*.local
+*.tsbuildinfo
+
+# Secrets - never commit
+.env
+.env.*
+!.env.example
+
+# Editors / OS / logs
+.idea
+.vscode
+.DS_Store
+*.log

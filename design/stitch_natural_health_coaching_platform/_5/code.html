@@ -1,0 +1,341 @@
+<!DOCTYPE html><html lang="he" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>צור קשר — פשוט לחיות טבעי</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#2E7D4F',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#D3F0DC',
+        'on-primary-container': '#144729',
+        'secondary': '#6B5C4C',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#F1DCC8',
+        'on-secondary-container': '#3B2E21',
+        'tertiary': '#23633D',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#D9F3DF',
+        'on-tertiary-container': '#144729',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#690005',
+        'success': '#2E7D4F',
+        'on-success': '#FFFFFF',
+        'success-container': '#D7F3E0',
+        'on-success-container': '#144729',
+        'warning': '#8C5E22',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FAECD8',
+        'on-warning-container': '#4A3110',
+        'info': '#356B70',
+        'on-info': '#FFFFFF',
+        'info-container': '#E0F0F1',
+        'on-info-container': '#183B3E',
+        'background': '#FFFFFF',
+        'on-background': '#1C1C18',
+        'surface': '#FFFFFF',
+        'surface-dim': '#E3E8E4',
+        'surface-bright': '#FFFFFF',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F7FAF8',
+        'surface-container': '#EFF5F1',
+        'surface-container-high': '#E6EFE9',
+        'surface-container-highest': '#DCE8E0',
+        'on-surface': '#1C1C18',
+        'surface-variant': '#E1EBE4',
+        'on-surface-variant': '#434842',
+        'outline': '#737872',
+        'outline-variant': '#C3CEC6',
+        'inverse-surface': '#31312D',
+        'inverse-on-surface': '#F3F0EA',
+        'inverse-primary': '#8AD4A6',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Frank Ruhl Libre"', 'sans-serif'],
+        'headline': ['"Frank Ruhl Libre"', 'sans-serif'],
+        'title': ['"Heebo"', 'sans-serif'],
+        'body': ['"Heebo"', 'sans-serif'],
+        'label': ['"Heebo"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;600;700&amp;family=Heebo:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary-container selection:text-on-primary-container">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Public Site Header (Shell Parity) -->
+    <header class="sticky top-0 z-30 bg-surface border-b border-outline-variant/50">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-xl py-gutter-md flex items-center justify-between gap-gutter-md">
+        <a href="../public-home/PublicHome.html" class="flex items-center gap-gutter-sm shrink-0">
+          <div class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center text-on-primary-container shrink-0">
+            <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">spa</span>
+          </div>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">פשוט לחיות טבעי</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant hidden sm:block">ליווי אישי לבריאות ולאורח חיים</span>
+          </div>
+        </a>
+
+        <nav aria-label="ניווט ראשי" class="hidden md:flex items-center gap-gutter-sm">
+          <a href="../public-home/PublicHome.html" class="px-gutter-md py-gutter-xs rounded-full text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">דף הבית</a>
+          <a href="../public-about/PublicAbout.html" class="px-gutter-md py-gutter-xs rounded-full text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">אודות</a>
+          <a href="../public-services/PublicServices.html" class="px-gutter-md py-gutter-xs rounded-full text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">שירותים ותוכניות</a>
+          <a href="PublicContact.html" class="px-gutter-md py-gutter-xs rounded-full bg-primary-container text-on-primary-container font-label text-label-lg transition-colors duration-state-change">צור קשר</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <a href="../public-login/PublicLogin.html" data-component-id="button-primary-pill" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md md:px-gutter-lg py-gutter-sm min-h-[44px] rounded-full bg-primary text-on-primary hover:bg-tertiary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">lock</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">כניסת מתאמנות</span>
+          </a>
+          <button type="button" id="mobile-menu-btn" aria-label="פתיחת תפריט" class="md:hidden inline-flex items-center justify-center w-11 h-11 rounded-full bg-surface-container-low text-on-surface border border-outline-variant/60">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <nav id="mobile-menu" aria-label="ניווט מובייל" class="hidden md:hidden border-t border-outline-variant/40 bg-surface-container-low px-gutter-md py-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <a href="../public-home/PublicHome.html" class="px-gutter-md py-gutter-sm rounded-lg text-on-surface-variant hover:bg-surface-container font-label text-label-lg">דף הבית</a>
+          <a href="../public-about/PublicAbout.html" class="px-gutter-md py-gutter-sm rounded-lg text-on-surface-variant hover:bg-surface-container font-label text-label-lg">אודות</a>
+          <a href="../public-services/PublicServices.html" class="px-gutter-md py-gutter-sm rounded-lg text-on-surface-variant hover:bg-surface-container font-label text-label-lg">שירותים ותוכניות</a>
+          <a href="PublicContact.html" class="px-gutter-md py-gutter-sm rounded-lg bg-primary-container text-on-primary-container font-label text-label-lg">צור קשר</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="flex-1">
+      <section class="max-w-7xl mx-auto px-gutter-md md:px-gutter-xl py-gutter-xl md:py-section">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <!-- Contact Form (7 cols) -->
+          <div class="lg:col-span-7 bg-surface-container-lowest rounded-xl p-gutter-lg md:p-gutter-xl border border-outline-variant/60 shadow-[0_4px_20px_-4px_rgba(28,28,24,0.05)] flex flex-col gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs">
+              <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">נדבר ונבדוק מה מתאים לך</h1>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                השאירי פרטים ואחזור אלייך תוך יום עסקים לשיחת היכרות קצרה ללא התחייבות.
+              </p>
+            </div>
+
+            <form id="contact-form" class="flex flex-col gap-gutter-md">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <label class="flex flex-col gap-gutter-xs w-full">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">שם מלא</span>
+                  <input type="text" required placeholder="השם שלך" class="w-full px-gutter-md py-gutter-sm min-h-[44px] rounded-md bg-surface-container-lowest border border-outline-variant text-on-surface placeholder:text-outline font-body text-body-md focus:border-primary focus:ring-1 focus:ring-primary transition-colors duration-state-change">
+                </label>
+
+                <label class="flex flex-col gap-gutter-xs w-full">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">טלפון</span>
+                  <input type="tel" required placeholder="050-0000000" class="w-full px-gutter-md py-gutter-sm min-h-[44px] rounded-md bg-surface-container-lowest border border-outline-variant text-on-surface placeholder:text-outline font-body text-body-md tabular-nums focus:border-primary focus:ring-1 focus:ring-primary transition-colors duration-state-change">
+                </label>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <label class="flex flex-col gap-gutter-xs w-full">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">דוא״ל</span>
+                  <input type="email" placeholder="name@example.co.il" class="w-full px-gutter-md py-gutter-sm min-h-[44px] rounded-md bg-surface-container-lowest border border-outline-variant text-on-surface placeholder:text-outline font-body text-body-md focus:border-primary focus:ring-1 focus:ring-primary transition-colors duration-state-change">
+                </label>
+
+                <label class="flex flex-col gap-gutter-xs w-full">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">תחום עניין</span>
+                  <select class="w-full px-gutter-md py-gutter-sm min-h-[44px] rounded-md bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-body-md focus:border-primary focus:ring-1 focus:ring-primary transition-colors duration-state-change">
+                    <option>איזון טבעי מלא (3 חודשים)</option>
+                    <option>התחלה טבעית (6 שבועות)</option>
+                    <option>פגישת ייעוץ ומיקוד</option>
+                    <option>עדיין מתלבטת — אשמח להתייעץ</option>
+                  </select>
+                </label>
+              </div>
+
+              <label class="flex flex-col gap-gutter-xs w-full">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">כמה מילים על המטרה שלך</span>
+                <textarea rows="4" placeholder="ספרי בקצרה מה היית רוצה לשפר בשגרה או בתזונה..." class="w-full px-gutter-md py-gutter-sm rounded-md bg-surface-container-lowest border border-outline-variant text-on-surface placeholder:text-outline font-body text-body-md focus:border-primary focus:ring-1 focus:ring-primary transition-colors duration-state-change"></textarea>
+              </label>
+
+              <div class="pt-gutter-xs flex flex-wrap items-center justify-between gap-gutter-md">
+                <button type="submit" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-sm min-h-[48px] rounded-full !bg-primary text-on-primary hover:!bg-tertiary font-label text-label-lg transition-colors duration-state-change">
+                  <span>שליחת פנייה לשיחת היכרות</span>
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">send</span>
+                </button>
+                <span id="contact-feedback" class="hidden font-label text-label-md text-success">הפנייה נשלחה בהצלחה! מיכל תחזור אלייך בקרוב.</span>
+              </div>
+            </form>
+          </div>
+
+          <!-- Contact Details Column (5 cols) -->
+          <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+            <article class="relative overflow-hidden bg-gradient-to-l from-primary-container/45 via-primary-container/25 to-surface-container-lowest rounded-xl p-gutter-lg md:p-gutter-xl border border-primary/25 flex flex-col gap-gutter-lg">
+              <svg class="hidden md:block absolute left-2 -bottom-6 w-48 h-48 text-primary/25 pointer-events-none" viewBox="0 0 220 220" fill="none" aria-hidden="true">
+                <path d="M22 204C58 150 104 106 188 60" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"></path>
+                <path d="M84 136C54 124 40 100 48 70C78 76 94 100 84 136Z" fill="currentColor" fill-opacity="0.45" stroke="currentColor" stroke-width="2"></path>
+                <path d="M124 100C98 84 88 58 100 30C128 38 140 66 124 100Z" fill="currentColor" fill-opacity="0.38" stroke="currentColor" stroke-width="2"></path>
+                <path d="M162 74C166 44 186 26 212 24C210 52 190 72 162 74Z" fill="currentColor" fill-opacity="0.55" stroke="currentColor" stroke-width="2"></path>
+              </svg>
+              <svg class="hidden md:block absolute -right-4 -top-4 w-28 h-28 text-primary/20 pointer-events-none" viewBox="0 0 160 160" fill="none" aria-hidden="true">
+                <path d="M144 14C112 42 84 70 50 106" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"></path>
+                <path d="M108 46C108 24 124 10 146 10C144 34 128 48 108 46Z" fill="currentColor" fill-opacity="0.45" stroke="currentColor" stroke-width="1.8"></path>
+              </svg>
+
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface relative z-10 inline-flex items-center gap-2">
+                <span class="material-symbols-outlined text-primary text-headline-sm" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">eco</span>
+                <span>דרכי יצירת קשר</span>
+              </h2>
+
+              <div class="flex flex-col gap-gutter-md relative z-10">
+                <div class="flex items-start gap-gutter-md">
+                  <div class="w-10 h-10 rounded-full bg-surface-container-lowest flex items-center justify-center text-primary shrink-0">
+                    <span class="material-symbols-outlined text-title-lg" aria-hidden="true">call</span>
+                  </div>
+                  <div>
+                    <p data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">טלפון ווואטסאפ</p>
+                    <p data-design-text-token="title-md" class="font-title text-title-md text-on-surface tabular-nums">054-7128890</p>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-gutter-md">
+                  <div class="w-10 h-10 rounded-full bg-surface-container-lowest flex items-center justify-center text-primary shrink-0">
+                    <span class="material-symbols-outlined text-title-lg" aria-hidden="true">mail</span>
+                  </div>
+                  <div>
+                    <p data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">דוא״ל</p>
+                    <p data-design-text-token="title-md" class="font-title text-title-md text-on-surface">michal@natural-living.co.il</p>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-gutter-md">
+                  <div class="w-10 h-10 rounded-full bg-surface-container-lowest flex items-center justify-center text-primary shrink-0">
+                    <span class="material-symbols-outlined text-title-lg" aria-hidden="true">location_on</span>
+                  </div>
+                  <div>
+                    <p data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">מיקום הקליניקה</p>
+                    <p data-design-text-token="title-md" class="font-title text-title-md text-on-surface">רמת אביב, תל אביב · ומפגשי זום</p>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-gutter-md">
+                  <div class="w-10 h-10 rounded-full bg-surface-container-lowest flex items-center justify-center text-primary shrink-0">
+                    <span class="material-symbols-outlined text-title-lg" aria-hidden="true">schedule</span>
+                  </div>
+                  <div>
+                    <p data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">שעות פעילות</p>
+                    <p data-design-text-token="title-md" class="font-title text-title-md text-on-surface tabular-nums">א׳–ה׳ · 08:30–18:00</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <div class="bg-secondary-container/35 rounded-xl p-gutter-lg border border-secondary-container flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-secondary-container">פגישת היכרות ראשונה פרונטלית</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                כדי לבנות תהליך מדויק ואישי, הפגישה הראשונה מתקיימת בקליניקה בתל אביב וכוללת מילוי משותף של שאלון ההיכרות.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Public Site Footer (Shell Parity) -->
+    <footer class="bg-surface-container-low border-t border-outline-variant/60">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-xl py-gutter-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-primary text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">spa</span>
+            <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">פשוט לחיות טבעי · מיכל שפירא</span>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant tabular-nums">054-7128890 · michal@natural-living.co.il · תל אביב והסביבה</p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-gutter-md">
+          <a href="../public-home/PublicHome.html" class="font-label text-label-md text-on-surface-variant hover:text-primary">דף הבית</a>
+          <a href="../public-about/PublicAbout.html" class="font-label text-label-md text-on-surface-variant hover:text-primary">אודות</a>
+          <a href="../public-services/PublicServices.html" class="font-label text-label-md text-on-surface-variant hover:text-primary">שירותים ותוכניות</a>
+          <a href="PublicContact.html" class="font-label text-label-md text-on-surface-variant hover:text-primary">צור קשר</a>
+          <a href="../public-login/PublicLogin.html" class="font-label text-label-md text-primary hover:underline">התחברות למתאמנות</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    if (menuBtn && mobileMenu) {
+      menuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+      });
+    }
+    const form = document.getElementById('contact-form');
+    const feedback = document.getElementById('contact-feedback');
+    if (form && feedback) {
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        feedback.classList.remove('hidden');
+      });
+    }
+  </script>
+
+
+</body></html>

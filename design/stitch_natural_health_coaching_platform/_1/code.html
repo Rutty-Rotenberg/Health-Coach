@@ -1,0 +1,432 @@
+<!DOCTYPE html><html lang="he" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>יומן פגישות — פשוט לחיות טבעי</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#2E7D4F',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#D3F0DC',
+        'on-primary-container': '#144729',
+        'secondary': '#6B5C4C',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#F1DCC8',
+        'on-secondary-container': '#3B2E21',
+        'tertiary': '#23633D',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#D9F3DF',
+        'on-tertiary-container': '#144729',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#690005',
+        'success': '#2E7D4F',
+        'on-success': '#FFFFFF',
+        'success-container': '#D7F3E0',
+        'on-success-container': '#144729',
+        'warning': '#8C5E22',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FAECD8',
+        'on-warning-container': '#4A3110',
+        'info': '#356B70',
+        'on-info': '#FFFFFF',
+        'info-container': '#E0F0F1',
+        'on-info-container': '#183B3E',
+        'background': '#FFFFFF',
+        'on-background': '#1C1C18',
+        'surface': '#FFFFFF',
+        'surface-dim': '#E3E8E4',
+        'surface-bright': '#FFFFFF',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F7FAF8',
+        'surface-container': '#EFF5F1',
+        'surface-container-high': '#E6EFE9',
+        'surface-container-highest': '#DCE8E0',
+        'on-surface': '#1C1C18',
+        'surface-variant': '#E1EBE4',
+        'on-surface-variant': '#434842',
+        'outline': '#737872',
+        'outline-variant': '#C3CEC6',
+        'inverse-surface': '#31312D',
+        'inverse-on-surface': '#F3F0EA',
+        'inverse-primary': '#8AD4A6',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Frank Ruhl Libre"', 'sans-serif'],
+        'headline': ['"Frank Ruhl Libre"', 'sans-serif'],
+        'title': ['"Heebo"', 'sans-serif'],
+        'body': ['"Heebo"', 'sans-serif'],
+        'label': ['"Heebo"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;700&amp;family=Heebo:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col lg:flex-row" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Sidebar Navigation (Coach Shell) -->
+    <aside class="relative overflow-hidden hidden lg:flex lg:flex-col lg:w-64 lg:shrink-0 min-h-[1024px] bg-surface-container-low border-l border-outline-variant/60 p-gutter-lg justify-between" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <svg class="absolute -left-6 bottom-12 w-40 h-40 text-primary/25 pointer-events-none" viewBox="0 0 160 160" fill="none" aria-hidden="true">
+        <path d="M20 150C44 112 78 78 132 48" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></path>
+        <path d="M62 106C40 100 28 82 34 60C56 62 70 80 62 106Z" fill="currentColor" fill-opacity="0.45" stroke="currentColor" stroke-width="1.8"></path>
+        <path d="M90 80C94 56 112 40 136 40C134 64 116 80 90 80Z" fill="currentColor" fill-opacity="0.55" stroke="currentColor" stroke-width="1.8"></path>
+        <path d="M74 94C98 96 116 112 118 134C94 132 76 116 74 94Z" fill="currentColor" fill-opacity="0.3" stroke="currentColor" stroke-width="1.8"></path>
+        <path d="M44 128C26 124 16 110 20 94C36 96 48 110 44 128Z" fill="currentColor" fill-opacity="0.35"></path>
+      </svg>
+      <div class="relative z-10 flex flex-col gap-gutter-xl">
+        <!-- Brand Mark -->
+        <div class="flex items-center gap-gutter-sm px-gutter-xs">
+          <div class="w-10 h-10 rounded-xl bg-primary-container text-on-primary-container flex items-center justify-center shrink-0">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M12 3C7.5 6.5 5 10.5 5 14.5C5 18.366 8.13401 21 12 21C15.866 21 19 18.366 19 14.5C19 10.5 16.5 6.5 12 3Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
+              <path d="M12 9V21M12 14L15.5 11.5M12 16.5L8.5 14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path>
+            </svg>
+          </div>
+          <div>
+            <p data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface leading-tight">פשוט לחיות טבעי</p>
+            <p data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">ממשק ניהול למאמנת</p>
+          </div>
+        </div>
+
+        <!-- Coach Nav -->
+        <nav aria-label="ניווט ראשי למאמנת" class="flex flex-col gap-gutter-xs">
+          <a href="../coach-dashboard/CoachDashboard.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm min-h-[44px] rounded-md text-on-surface-variant hover:bg-surface-container hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">dashboard</span>
+            <span data-design-text-token="label-lg">לוח בקרה</span>
+          </a>
+          <a href="../client-management-natural/ClientManagementNatural.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm min-h-[44px] rounded-md text-on-surface-variant hover:bg-surface-container hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">group</span>
+            <span data-design-text-token="label-lg">מתאמנות</span>
+          </a>
+          <a href="CoachMeetings.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm min-h-[44px] rounded-md bg-primary-container text-on-primary-container font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">calendar_month</span>
+            <span data-design-text-token="label-lg">פגישות</span>
+          </a>
+          <a href="../coach-programs/CoachPrograms.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm min-h-[44px] rounded-md text-on-surface-variant hover:bg-surface-container hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">spa</span>
+            <span data-design-text-token="label-lg">תוכניות אישיות</span>
+          </a>
+          <a href="../coach-content/CoachContent.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm min-h-[44px] rounded-md text-on-surface-variant hover:bg-surface-container hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu_book</span>
+            <span data-design-text-token="label-lg">ספריית תוכן</span>
+          </a>
+          <a href="#" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm min-h-[44px] rounded-md text-on-surface-variant hover:bg-surface-container hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">settings</span>
+            <span data-design-text-token="label-lg">הגדרות</span>
+          </a>
+        </nav>
+      </div>
+
+      <!-- Coach Identity -->
+      <div class="pt-gutter-md border-t border-outline-variant/60 flex items-center gap-gutter-md">
+        <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAIAAAACCAIAAAD91JpzAAAAFklEQVR4nGP8//8/AwMDEwMDAwMDAwAkBgMB/DXemwAAAABJRU5ErkJggg==" alt="מיכל שפירא" class="w-10 h-10 rounded-full object-cover ring-2 ring-primary-container">
+        <div class="min-w-0">
+          <p data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">מיכל שפירא</p>
+          <p data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">מאמנת אורח חיים בריא</p>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Content Area -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <!-- Top Bar (Shell Parity) -->
+      <header class="bg-surface border-b border-outline-variant/50 px-gutter-md md:px-gutter-xl py-gutter-md flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-md">
+          <button type="button" aria-label="פתיחת תפריט" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-md bg-surface-container-low text-on-surface">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+          <div>
+            <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">יומן פגישות וניהול מועדים</h1>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant tabular-nums">דצמבר 2026 · 8 פגישות מתוכננות השבוע</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-gutter-sm">
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="התראות ועדכונים" class="relative inline-flex items-center justify-center w-11 h-11 rounded-full bg-surface-container-lowest text-on-surface-variant border border-outline-variant hover:bg-surface-container-high hover:text-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">notifications</span>
+            <span class="absolute top-2.5 left-2.5 w-2 h-2 rounded-full bg-primary"></span>
+          </button>
+          <a href="../meeting-documentation/MeetingDocumentation.html" data-component-id="button-with-icon-pill" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm min-h-[44px] rounded-full bg-primary text-on-primary hover:bg-tertiary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">add</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">תיעוד פגישה חדשה</span>
+          </a>
+        </div>
+      </header>
+
+      <main class="flex-1 p-gutter-md md:p-gutter-xl max-w-7xl w-full mx-auto flex flex-col gap-gutter-xl">
+        <!-- Top Row: Calendar Overview + Quick Schedule Form -->
+        <div class="grid grid-cols-1 xl:grid-cols-12 gap-gutter-xl items-start">
+          <!-- Weekly Calendar Strip & Filters (7 cols) -->
+          <section class="relative overflow-hidden xl:col-span-7 bg-surface-container-lowest rounded-xl p-gutter-lg border border-outline-variant/60 shadow-[0_4px_20px_-4px_rgba(28,28,24,0.05)] flex flex-col gap-gutter-lg">
+            <svg class="absolute -left-3 -bottom-3 w-32 h-32 text-primary/15 pointer-events-none" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+              <path d="M16 108C34 80 58 56 94 36" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"></path>
+              <path d="M48 74C30 68 22 52 26 36C44 38 54 54 48 74Z" fill="currentColor" fill-opacity="0.45"></path>
+              <path d="M70 54C74 36 88 22 108 22C106 42 90 54 70 54Z" fill="currentColor" fill-opacity="0.5"></path>
+            </svg>
+            <header class="relative z-10 flex flex-wrap items-center justify-between gap-gutter-md">
+              <div>
+                <div class="flex items-center gap-gutter-xs">
+                  <span class="material-symbols-outlined text-primary text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">eco</span>
+                  <h2 data-design-text-token="headline-sm" class="font-title text-headline-sm text-on-surface">לוח שבועי · 01.12–08.12.2026</h2>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">סינון לפי סטטוס או סוג פגישה</p>
+              </div>
+              <div class="flex flex-wrap items-center gap-gutter-xs">
+                <button type="button" class="px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-md">הכל</button>
+                <button type="button" class="px-gutter-md py-gutter-xs rounded-full bg-surface-container-low text-on-surface-variant hover:bg-surface-container font-label text-label-md">מתוכננות</button>
+                <button type="button" class="px-gutter-md py-gutter-xs rounded-full bg-surface-container-low text-on-surface-variant hover:bg-surface-container font-label text-label-md">הושלמו</button>
+                <button type="button" class="px-gutter-md py-gutter-xs rounded-full bg-surface-container-low text-on-surface-variant hover:bg-surface-container font-label text-label-md">נדחו / בוטלו</button>
+              </div>
+            </header>
+
+            <!-- 7-Day Strip -->
+            <div class="relative z-10 grid grid-cols-7 gap-gutter-xs text-center">
+              <div class="p-gutter-sm rounded-lg bg-surface-container-low flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">א׳</span>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface tabular-nums">06</span>
+                <span class="w-1.5 h-1.5 rounded-full bg-outline-variant mx-auto"></span>
+              </div>
+              <div class="p-gutter-sm rounded-lg bg-surface-container-low flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">ב׳</span>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface tabular-nums">07</span>
+                <span class="w-1.5 h-1.5 rounded-full bg-primary mx-auto"></span>
+              </div>
+              <div class="p-gutter-sm rounded-lg bg-primary-container/60 border border-primary flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-primary-container">ג׳</span>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-on-primary-container tabular-nums">08</span>
+                <span class="w-1.5 h-1.5 rounded-full bg-primary mx-auto"></span>
+              </div>
+              <div class="p-gutter-sm rounded-lg bg-surface-container-low flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">ד׳</span>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface tabular-nums">09</span>
+                <span class="w-1.5 h-1.5 rounded-full bg-primary mx-auto"></span>
+              </div>
+              <div class="p-gutter-sm rounded-lg bg-primary text-on-primary flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-primary">ה׳ (היום)</span>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-on-primary tabular-nums">03</span>
+                <span class="w-1.5 h-1.5 rounded-full bg-on-primary mx-auto"></span>
+              </div>
+              <div class="p-gutter-sm rounded-lg bg-surface-container-low flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">ו׳</span>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface tabular-nums">04</span>
+                <span class="w-1.5 h-1.5 rounded-full bg-outline-variant mx-auto"></span>
+              </div>
+              <div class="p-gutter-sm rounded-lg bg-surface-container-low/50 flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-outline">ש׳</span>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-outline tabular-nums">05</span>
+                <span class="w-1.5 h-1.5 rounded-full bg-transparent mx-auto"></span>
+              </div>
+            </div>
+
+            <!-- Meetings List -->
+            <div class="relative z-10 flex flex-col gap-gutter-sm">
+              <!-- Meeting 1: In-person first intake -->
+              <div class="p-gutter-md rounded-xl bg-primary-container/25 border border-primary-container flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+                <div class="flex items-center gap-gutter-md">
+                  <img src="images/image_1.png" alt="עמית שפירא" class="w-11 h-11 rounded-full object-cover ring-2 ring-primary-container shrink-0">
+                  <div>
+                    <div class="flex items-center gap-gutter-sm flex-wrap">
+                      <p data-design-text-token="title-md" class="font-title text-title-md text-on-surface">עמית שפירא · פגישת היכרות</p>
+                      <span class="px-gutter-sm py-0.5 rounded-full bg-primary-container text-on-primary-container font-label text-label-sm">פרונטלית בקליניקה</span>
+                    </div>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant tabular-nums">יום חמישי, 03.12.2026 · 11:00 (75 דק׳) · מילוי שאלון היכרות</p>
+                  </div>
+                </div>
+                <div class="flex items-center gap-gutter-sm shrink-0">
+                  <span data-component-id="badge-info" data-component-type="badge" data-component-variant="info" class="px-gutter-md py-gutter-xs rounded-full bg-info-container text-on-info-container font-label text-label-md">מתוכננת</span>
+                  <a href="../meeting-documentation/MeetingDocumentation.html" class="px-gutter-md py-gutter-xs rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface hover:bg-surface-container font-label text-label-md">תיעוד</a>
+                </div>
+              </div>
+
+              <!-- Meeting 2: Zoom follow-up -->
+              <div class="p-gutter-md rounded-xl bg-surface-container-low border border-outline-variant/60 flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+                <div class="flex items-center gap-gutter-md">
+                  <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAIAAAACCAIAAAD91JpzAAAAFklEQVR4nGP8//8/AwMDEwMDAwMDAwAkBgMB/DXemwAAAABJRU5ErkJggg==" alt="נועה לוי" class="w-11 h-11 rounded-full object-cover ring-2 ring-primary-container shrink-0">
+                  <div>
+                    <div class="flex items-center gap-gutter-sm flex-wrap">
+                      <p data-design-text-token="title-md" class="font-title text-title-md text-on-surface">נועה לוי · מעקב שבועי #5</p>
+                      <span class="px-gutter-sm py-0.5 rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface-variant font-label text-label-sm">זום</span>
+                    </div>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant tabular-nums">יום שלישי, 08.12.2026 · 10:00 (45 דק׳)</p>
+                  </div>
+                </div>
+                <div class="flex items-center gap-gutter-sm shrink-0">
+                  <span data-component-id="badge-info" data-component-type="badge" data-component-variant="info" class="px-gutter-md py-gutter-xs rounded-full bg-info-container text-on-info-container font-label text-label-md">מתוכננת</span>
+                  <a href="../client-profile/ClientProfile.html" class="px-gutter-md py-gutter-xs rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface hover:bg-surface-container font-label text-label-md">פרופיל</a>
+                </div>
+              </div>
+
+              <!-- Meeting 3: Completed -->
+              <div class="p-gutter-md rounded-xl bg-surface-container-low border border-outline-variant/60 flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+                <div class="flex items-center gap-gutter-md">
+                  <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAIAAAACCAIAAAD91JpzAAAAFklEQVR4nGP8//8/AwMDEwMDAwMDAwAkBgMB/DXemwAAAABJRU5ErkJggg==" alt="נועה לוי" class="w-11 h-11 rounded-full object-cover ring-2 ring-success-container shrink-0">
+                  <div>
+                    <div class="flex items-center gap-gutter-sm flex-wrap">
+                      <p data-design-text-token="title-md" class="font-title text-title-md text-on-surface">נועה לוי · מעקב הרגלי בוקר #4</p>
+                      <span class="px-gutter-sm py-0.5 rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface-variant font-label text-label-sm">זום</span>
+                    </div>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant tabular-nums">יום שלישי, 01.12.2026 · 10:00 (45 דק׳)</p>
+                  </div>
+                </div>
+                <div class="flex items-center gap-gutter-sm shrink-0">
+                  <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" class="px-gutter-md py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-md">הושלמה</span>
+                  <a href="../meeting-documentation/MeetingDocumentation.html" class="px-gutter-md py-gutter-xs rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface hover:bg-surface-container font-label text-label-md">סיכום</a>
+                </div>
+              </div>
+
+              <!-- Meeting 4: Postponed -->
+              <div class="p-gutter-md rounded-xl bg-secondary-container/25 border border-secondary-container flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+                <div class="flex items-center gap-gutter-md">
+                  <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAIAAAACCAIAAAD91JpzAAAAFklEQVR4nGP8//8/AwMDEwMDAwMDAwAkBgMB/DXemwAAAABJRU5ErkJggg==" alt="דנה כהן" class="w-11 h-11 rounded-full object-cover ring-2 ring-warning-container shrink-0">
+                  <div>
+                    <div class="flex items-center gap-gutter-sm flex-wrap">
+                      <p data-design-text-token="title-md" class="font-title text-title-md text-on-surface">דנה כהן · שיחת חיזוק קצרה</p>
+                      <span class="px-gutter-sm py-0.5 rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface-variant font-label text-label-sm">טלפון</span>
+                    </div>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant tabular-nums">מועד מקורי: 02.12.2026 · 14:30 (30 דק׳)</p>
+                  </div>
+                </div>
+                <div class="flex items-center gap-gutter-sm shrink-0">
+                  <span class="px-gutter-md py-gutter-xs rounded-full bg-warning-container text-on-warning-container font-label text-label-md">נדחתה</span>
+                  <button type="button" class="px-gutter-md py-gutter-xs rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface hover:bg-surface-container font-label text-label-md">קביעה מחדש</button>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Schedule New Meeting Card (5 cols) -->
+          <section class="relative overflow-hidden xl:col-span-5 bg-surface-container-lowest rounded-xl p-gutter-lg border border-outline-variant/60 shadow-[0_4px_20px_-4px_rgba(28,28,24,0.05)] flex flex-col gap-gutter-md">
+            <svg class="absolute -left-3 -top-3 w-28 h-28 text-primary/15 pointer-events-none" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+              <path d="M14 12C34 36 58 56 94 72" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"></path>
+              <path d="M46 40C48 20 62 10 82 10C80 30 66 40 46 40Z" fill="currentColor" fill-opacity="0.45"></path>
+              <path d="M66 58C46 62 34 76 36 96C56 94 68 78 66 58Z" fill="currentColor" fill-opacity="0.35"></path>
+            </svg>
+            <div class="relative z-10">
+              <div class="flex items-center gap-gutter-xs">
+                <span class="material-symbols-outlined text-primary text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">psychiatry</span>
+                <h2 data-design-text-token="headline-sm" class="font-title text-headline-sm text-on-surface">קביעת פגישה חדשה</h2>
+              </div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">פגישת היכרות ראשונה מתקיימת תמיד פרונטלית בקליניקה</p>
+            </div>
+
+            <form class="flex flex-col gap-gutter-md">
+              <label class="flex flex-col gap-gutter-xs w-full">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">בחירת מתאמנת</span>
+                <select class="w-full px-gutter-md py-gutter-sm min-h-[44px] rounded-md bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-body-md focus:border-primary focus:ring-1 focus:ring-primary">
+                  <option>נועה לוי</option>
+                  <option>דנה כהן</option>
+                  <option>עמית שפירא (מתאמנת חדשה — פגישת היכרות)</option>
+                  <option>רוני אברהם</option>
+                </select>
+              </label>
+
+              <div class="grid grid-cols-2 gap-gutter-md">
+                <label class="flex flex-col gap-gutter-xs w-full">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">תאריך</span>
+                  <input type="text" value="09.12.2026" class="w-full px-gutter-md py-gutter-sm min-h-[44px] rounded-md bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-body-md tabular-nums focus:border-primary focus:ring-1 focus:ring-primary">
+                </label>
+                <label class="flex flex-col gap-gutter-xs w-full">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">שעה</span>
+                  <input type="text" value="10:30" class="w-full px-gutter-md py-gutter-sm min-h-[44px] rounded-md bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-body-md tabular-nums focus:border-primary focus:ring-1 focus:ring-primary">
+                </label>
+              </div>
+
+              <div class="grid grid-cols-2 gap-gutter-md">
+                <label class="flex flex-col gap-gutter-xs w-full">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">משך פגישה</span>
+                  <select class="w-full px-gutter-md py-gutter-sm min-h-[44px] rounded-md bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-body-md focus:border-primary focus:ring-1 focus:ring-primary">
+                    <option>45 דקות</option>
+                    <option>60 דקות</option>
+                    <option>75 דקות (היכרות)</option>
+                    <option>30 דקות</option>
+                  </select>
+                </label>
+                <label class="flex flex-col gap-gutter-xs w-full">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">סוג פגישה</span>
+                  <select class="w-full px-gutter-md py-gutter-sm min-h-[44px] rounded-md bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-body-md focus:border-primary focus:ring-1 focus:ring-primary">
+                    <option>פרונטלי</option>
+                    <option>זום</option>
+                    <option>טלפון</option>
+                  </select>
+                </label>
+              </div>
+
+              <div class="p-gutter-md rounded-xl bg-primary-container/30 border border-primary-container flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-primary text-title-lg mt-0.5" aria-hidden="true">info</span>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-primary-container">
+                  שימי לב: עבור מתאמנת חדשה, פגישת ההיכרות הראשונה מוגדרת אוטומטית כפגישה פרונטלית למילוי השאלון המשותף.
+                </p>
+              </div>
+
+              <button type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-sm min-h-[48px] rounded-full bg-primary text-on-primary hover:bg-tertiary font-label text-label-lg transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">event_available</span>
+                <span>שמירת מועד ביומן</span>
+              </button>
+            </form>
+          </section>
+        </div>
+      </main>
+    </div>
+  </div>
+
+
+</body></html>
