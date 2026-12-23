@@ -4,6 +4,7 @@ import { Link } from 'react-router'
 import { LeafBranch } from '@/components/common/LeafBranch'
 import { ButtonLink } from '@/components/ui/ButtonLink'
 import { Card } from '@/components/ui/Card'
+import { ClientAppointments } from '@/features/appointments/ClientAppointments'
 import { ClientAvatar } from '@/features/clients/ClientAvatar'
 import { ClientLoader } from '@/features/clients/ClientLoader'
 import { ClientStatusBadge } from '@/features/clients/ClientStatusBadge'
@@ -67,6 +68,7 @@ function ClientProfile({ client }: { client: Client }) {
           <Detail label="מין">{client.gender && genderLabels[client.gender]}</Detail>
         </dl>
       </Card>
+      <ClientAppointments clientId={client.id} />
       <QuestionnaireList clientId={client.id} />
     </div>
   )

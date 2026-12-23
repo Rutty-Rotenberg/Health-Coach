@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { useForm, useWatch, type Control, type UseFormRegister } from 'react-hook-form'
-import { Button } from '@/components/ui/Button'
+import { SaveBar, type SaveResult } from '@/components/common/SaveBar'
 import { Card } from '@/components/ui/Card'
 import { CheckboxField } from '@/components/ui/CheckboxField'
 import { TextAreaField } from '@/components/ui/TextAreaField'
@@ -18,7 +18,7 @@ interface QuestionnaireFormProps {
 }
 
 export function QuestionnaireForm({ client, form, savedAnswers }: QuestionnaireFormProps) {
-  const [message, setMessage] = useState<'saved' | 'failed' | null>(null)
+  const [result, setResult] = useState<SaveResult>(null)
   const sections = form.sections.filter(
     (section) => !section.hiddenFor || section.hiddenFor !== client.gender,
   )
@@ -42,23 +42,17 @@ export function QuestionnaireForm({ client, form, savedAnswers }: QuestionnaireF
   useUnsavedChangesWarning(isDirty)
 
   async function onSubmit(answers: Answers) {
-    setMessage(null)
+    setResult(null)
     try {
       await saveAnswers(client.id, form.key, answers)
       // Keeps anything typed while the save was in progress, still marked as unsaved.
       reset(answers, { keepValues: true })
-      setMessage('saved')
+      setResult('saved')
     } catch (error) {
       console.error('Saving the form failed', error)
-      setMessage('failed')
+      setResult('failed')
     }
   }
-
-  let status = ''
-  if (isSubmitting) status = 'השמירה מתבצעת…'
-  else if (message === 'failed') status = 'השמירה לא הצליחה. התשובות עדיין כאן, אפשר לנסות שוב.'
-  else if (isDirty) status = 'יש שינויים שלא נשמרו'
-  else if (message === 'saved') status = 'הטופס נשמר'
 
   return (
     <form noValidate onSubmit={handleSubmit(onSubmit)} className="flex flex-col gap-6">
@@ -87,14 +81,7 @@ export function QuestionnaireForm({ client, form, savedAnswers }: QuestionnaireF
           </div>
         </Card>
       ))}
-      <div className="sticky bottom-0 -mx-4 flex flex-wrap items-center gap-4 border-t border-line bg-surface px-4 py-3">
-        <Button type="submit" disabled={isSubmitting}>
-          שמירת הטופס
-        </Button>
-        <p role="status" className={message === 'failed' ? 'text-sm text-danger' : 'text-sm text-muted'}>
-          {status}
-        </p>
-      </div>
+      <SaveBar label="שמירת הטופס" isDirty={isDirty} isSubmitting={isSubmitting} result={result} />
     </form>
   )
 }

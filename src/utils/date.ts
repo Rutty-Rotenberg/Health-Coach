@@ -5,6 +5,31 @@ export function toDateInputValue(date: Date): string {
   return `${date.getFullYear()}-${month}-${day}`
 }
 
+function parseDate(isoDate: string): Date {
+  const [year, month, day] = isoDate.split('-').map(Number)
+  return new Date(year, month - 1, day)
+}
+
+export function isIsoDate(text: string): boolean {
+  return /^\d{4}-\d{2}-\d{2}$/.test(text) && toDateInputValue(parseDate(text)) === text
+}
+
+export function addDays(isoDate: string, days: number): string {
+  const date = parseDate(isoDate)
+  date.setDate(date.getDate() + days)
+  return toDateInputValue(date)
+}
+
+/** The Sunday of the same week. */
+export function startOfWeek(isoDate: string): string {
+  return addDays(isoDate, -parseDate(isoDate).getDay())
+}
+
+/** '2026-12-23' -> 'יום רביעי' */
+export function formatWeekday(isoDate: string): string {
+  return new Intl.DateTimeFormat('he', { weekday: 'long' }).format(parseDate(isoDate))
+}
+
 /** '2026-12-08' -> '08.12.2026' */
 export function formatDate(isoDate: string): string {
   return isoDate.split('-').reverse().join('.')
@@ -12,12 +37,11 @@ export function formatDate(isoDate: string): string {
 
 /** '2026-12-23' -> the Hebrew date, e.g. '13 בטבת 5787' */
 export function formatHebrewDate(isoDate: string): string {
-  const [year, month, day] = isoDate.split('-').map(Number)
   return new Intl.DateTimeFormat('he-u-ca-hebrew', {
     day: 'numeric',
     month: 'long',
     year: 'numeric',
-  }).format(new Date(year, month - 1, day))
+  }).format(parseDate(isoDate))
 }
 
 export function getAge(birthDate: string, today = new Date()): number {
