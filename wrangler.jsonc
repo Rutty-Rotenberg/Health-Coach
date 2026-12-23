@@ -1,0 +1,11 @@
+{
+  "$schema": "https://unpkg.com/wrangler/config-schema.json",
+  "name": "health-coach",
+  "compatibility_date": "2026-12-01",
+  // Static site: Cloudflare serves the output of "npm run build".
+  "assets": {
+    "directory": "./dist",
+    // Unknown URLs return index.html, so React Router can handle them.
+    "not_found_handling": "single-page-application"
+  }
+}

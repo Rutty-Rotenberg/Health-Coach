@@ -8,6 +8,10 @@ export const paths = {
   coach: {
     dashboard: '/coach',
     clients: '/coach/clients',
+    newClient: '/coach/clients/new',
+    client: (id: string) => `/coach/clients/${id}`,
+    clientForm: (id: string, formKey: string) => `/coach/clients/${id}/forms/${formKey}`,
+    editClient: (id: string) => `/coach/clients/${id}/edit`,
     calendar: '/coach/calendar',
     content: '/coach/content',
   },

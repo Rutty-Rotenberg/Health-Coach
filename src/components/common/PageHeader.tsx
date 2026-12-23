@@ -3,7 +3,7 @@ import type { ReactNode } from 'react'
 interface PageHeaderProps {
   title: string
   description?: string
-  /** Buttons shown at the end of the row, e.g. "הוספת מתאמנת". */
+  /** Buttons shown at the end of the row, e.g. "הוספה". */
   actions?: ReactNode
 }
 

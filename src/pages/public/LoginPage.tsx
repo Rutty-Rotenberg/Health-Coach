@@ -51,14 +51,14 @@ export function LoginPage() {
                 <Lock aria-hidden className="size-4" />
                 אזור אישי מאובטח
               </span>
-              <h1 className="text-3xl md:text-4xl">כניסה למתאמנות</h1>
+              <h1 className="text-3xl md:text-4xl">כניסה לאזור האישי</h1>
               <p className="text-sm text-muted">
-                התחברי כדי לצפות בתוכנית האישית שלך, במשימות השבועיות ובספריית התוכן הפרטית.
+                התחברות לצפייה בתוכנית האישית, במשימות השבועיות ובספריית התוכן הפרטית.
               </p>
             </div>
             <LoginForm />
             <p className="border-t border-line/60 pt-4 text-center text-sm text-muted">
-              עדיין לא מתאמנת אצלנו?{' '}
+              עדיין לא בתהליך ליווי?{' '}
               <Link to={paths.contact} className="font-medium text-primary hover:underline">
                 לתיאום שיחת היכרות
               </Link>
@@ -67,7 +67,7 @@ export function LoginPage() {
         )}
       </main>
       <footer className="py-4 text-center text-xs text-muted">
-        פשוט לחיות טבעי · גישה פרטית למתאמנות רשומות בלבד
+        פשוט לחיות טבעי · הגישה למתאמנים רשומים בלבד
       </footer>
     </div>
   )

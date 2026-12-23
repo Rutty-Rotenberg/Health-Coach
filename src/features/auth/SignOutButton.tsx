@@ -24,7 +24,7 @@ export function SignOutButton({ className }: { className?: string }) {
       </Button>
       {status === 'failed' && (
         <p role="alert" className="text-sm text-danger">
-          היציאה לא הצליחה. נסי שוב.
+          היציאה לא הצליחה. אפשר לנסות שוב.
         </p>
       )}
     </div>

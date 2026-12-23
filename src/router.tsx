@@ -4,6 +4,11 @@ import { PublicLayout } from '@/components/layout/PublicLayout'
 import { clientNav, coachNav, publicNav } from '@/components/layout/navigation'
 import { RequireRole } from '@/features/auth/RequireRole'
 import { paths } from '@/lib/paths'
+import { ClientProfilePage } from '@/pages/coach/ClientProfilePage'
+import { ClientsPage } from '@/pages/coach/ClientsPage'
+import { EditClientPage } from '@/pages/coach/EditClientPage'
+import { NewClientPage } from '@/pages/coach/NewClientPage'
+import { QuestionnairePage } from '@/pages/coach/QuestionnairePage'
 import { NotFoundPage } from '@/pages/NotFoundPage'
 import { PlaceholderPage } from '@/pages/PlaceholderPage'
 import { LoginPage } from '@/pages/public/LoginPage'
@@ -34,7 +39,14 @@ export const router = createBrowserRouter([
                 areaLabel="ממשק ניהול למאמנת"
               />
             ),
-            children: placeholderRoutes(coachNav),
+            children: [
+              ...placeholderRoutes(coachNav.filter(({ to }) => to !== paths.coach.clients)),
+              { path: paths.coach.clients, element: <ClientsPage /> },
+              { path: paths.coach.newClient, element: <NewClientPage /> },
+              { path: paths.coach.client(':clientId'), element: <ClientProfilePage /> },
+              { path: paths.coach.clientForm(':clientId', ':formKey'), element: <QuestionnairePage /> },
+              { path: paths.coach.editClient(':clientId'), element: <EditClientPage /> },
+            ],
           },
         ],
       },

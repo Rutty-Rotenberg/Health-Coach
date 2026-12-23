@@ -19,7 +19,7 @@ export const publicNav: NavItem[] = [
 
 export const coachNav: NavItem[] = [
   { label: 'לוח בקרה', to: paths.coach.dashboard, icon: LayoutDashboard, end: true },
-  { label: 'מתאמנות', to: paths.coach.clients, icon: Users },
+  { label: 'מתאמנים', to: paths.coach.clients, icon: Users },
   { label: 'יומן פגישות', to: paths.coach.calendar, icon: CalendarDays },
   { label: 'ספריית תוכן', to: paths.coach.content, icon: BookOpen },
 ]

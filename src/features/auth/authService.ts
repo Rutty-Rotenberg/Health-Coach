@@ -35,7 +35,7 @@ export function getSignInErrorMessage(error: unknown): string {
   if (isAuthApiError(error)) {
     if (error.code === 'invalid_credentials') return 'הדוא״ל או הסיסמה אינם נכונים.'
     if (error.code === 'email_not_confirmed') return 'כתובת הדוא״ל עדיין לא אומתה.'
-    if (error.status === 429) return 'היו יותר מדי ניסיונות. נסי שוב בעוד כמה דקות.'
+    if (error.status === 429) return 'היו יותר מדי ניסיונות. אפשר לנסות שוב בעוד כמה דקות.'
   }
-  return 'לא הצלחנו להתחבר כרגע. בדקי את החיבור לאינטרנט ונסי שוב.'
+  return 'לא הצלחנו להתחבר כרגע. כדאי לבדוק את החיבור לאינטרנט ולנסות שוב.'
 }

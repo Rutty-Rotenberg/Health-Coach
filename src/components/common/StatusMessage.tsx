@@ -36,7 +36,7 @@ interface ErrorStateProps {
   onRetry?: () => void
 }
 
-export function ErrorState({ message = 'משהו השתבש. נסי שוב.', onRetry }: ErrorStateProps) {
+export function ErrorState({ message = 'משהו השתבש. אפשר לנסות שוב.', onRetry }: ErrorStateProps) {
   return (
     <Card role="alert" className="flex flex-col items-center gap-4 py-12 text-center">
       <CircleAlert aria-hidden className="size-8 text-danger" />
